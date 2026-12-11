@@ -10,4 +10,7 @@ Since the structures themselves are too much to fit in this repository, you may 
 /work/aghoghoo/1_csce_project/DFT
 /work/aghoghoo/1_csce_project/DFT_2
 
+In addition, data files for IFC fitting that are too large to post here (even when compressed) can be found in this archive on Hyperion:
+/work/iagross/CSCE883_Data
+
 "" ""
